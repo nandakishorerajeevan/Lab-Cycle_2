@@ -27,7 +27,8 @@ def avg_mark_of_gardes():
     print(f"\n{'Average Mark Of Students Having Same Grades':^40}\n")
 
     for subject in subjects:
-        grouping_by_grade = df[subject].groupby(df["Grade"]).mean(float)
+        df[subject] = pd.to_numeric(df[subject], errors="coerce")
+        grouping_by_grade = df[subject].groupby(df["Grade"]).mean()
 
         print(f"{subject :^40}")
         print(f"{'x' *40:^40}")

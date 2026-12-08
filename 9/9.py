@@ -26,8 +26,8 @@ def num_of_samples_species():
 
 def sepallength_petallength_histogram():
 
-    plt.hist(df["sepal_length"], bins=10, alpha=0.5, color="red", label="Sepal Length")
-    plt.hist(df["petal_length"], bins=10, alpha=0.5, color="blue", label="petal Length")
+    plt.hist(df["sepal_length"], bins=10, alpha=0.5, color="red", label="Sepal Length", edgecolor="black")
+    plt.hist(df["petal_length"], bins=10, alpha=0.5, color="blue", label="petal Length", edgecolor="black" )
 
     plt.xlabel("Values")
     plt.ylabel("Frequency")
